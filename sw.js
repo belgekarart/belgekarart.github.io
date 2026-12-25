@@ -1,6 +1,6 @@
 // Sayfanın kendisini saklar ki internet kapalıyken de açılsın.
 // Yalnız sitenin kendi dosyaları saklanır; belgeler buraya hiç uğramaz.
-const SURUM = "b5979485ea";
+const SURUM = "92211ce201";
 const DOSYALAR = ["./","gizlilik.html","rehber/kimlik-fotografi-gonderirken.html","rehber/kimlik-fotografimi-gonderdim.html","rehber/otel-kimlik-fotokopisi.html","belge-karart-e7f48bd37f.js","stil-08aa843f92.css","plus-jakarta-sans.woff2","ikon-512.png","manifest.webmanifest"];
 const DEPO = `belge-karart-${SURUM}`;
 
