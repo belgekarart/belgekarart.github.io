@@ -1,7 +1,7 @@
 // Sayfanın kendisini saklar ki internet kapalıyken de açılsın.
 // Yalnız sitenin kendi dosyaları saklanır; belgeler buraya hiç uğramaz.
-const SURUM = "780288b088";
-const DOSYALAR = ["./","gizlilik.html","rehber/kimlik-fotografi-gonderirken.html","rehber/kimlik-fotografimi-gonderdim.html","rehber/kiralik-ev-icin-belgeler.html","rehber/otel-kimlik-fotokopisi.html","belge-karart-e7f48bd37f.js","stil-08aa843f92.css","plus-jakarta-sans.woff2","ikon-512.png","manifest.webmanifest"];
+const SURUM = "08d2387281";
+const DOSYALAR = ["./","gizlilik.html","rehber/dekontta-bilgi-gizleme.html","rehber/kimlik-fotografi-gonderirken.html","rehber/kimlik-fotografimi-gonderdim.html","rehber/kimlik-fotokopisi-uzerine-ne-yazilir.html","rehber/kiralik-ev-icin-belgeler.html","rehber/otel-kimlik-fotokopisi.html","belge-karart-e7f48bd37f.js","stil-c4a9135dbf.css","plus-jakarta-sans.woff2","ikon-512.png","manifest.webmanifest"];
 const DEPO = `belge-karart-${SURUM}`;
 
 self.addEventListener('install', (olay) => {

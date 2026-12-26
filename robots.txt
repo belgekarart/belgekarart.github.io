@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://belgekarart.github.io/sitemap.xml
