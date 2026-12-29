@@ -5,14 +5,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<title>Kimlik ve dekont fotoğrafında bilgi karartma | Belge Karart</title>
-<meta name="description" content="Kimlik, ehliyet ya da dekont fotoğrafındaki numarayı dokunarak kalıcı kapatın, üstüne kime verdiğinizi yazın. Ücretsiz, üyeliksiz; fotoğraf cihazınızdan çıkmaz.">
+<title>Kimlik ve dekontta bilgi gizleme, PDF karartma | Belge Karart</title>
+<meta name="description" content="Kimlik, ehliyet ya da dekonttaki numarayı dokunarak kalıcı kapatın, üstüne kime verdiğinizi yazın. Fotoğraf ve PDF açar. Ücretsiz, üyeliksiz; belge cihazınızdan çıkmaz.">
 <link rel="canonical" href="https://belgekarart.github.io/">
 <meta name="theme-color" content="#0e513d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Kimlik ve dekont fotoğrafında bilgi karartma | Belge Karart">
-<meta property="og:description" content="Kimlik, ehliyet ya da dekont fotoğrafındaki numarayı dokunarak kalıcı kapatın, üstüne kime verdiğinizi yazın. Ücretsiz, üyeliksiz; fotoğraf cihazınızdan çıkmaz.">
+<meta property="og:title" content="Kimlik ve dekontta bilgi gizleme, PDF karartma | Belge Karart">
+<meta property="og:description" content="Kimlik, ehliyet ya da dekonttaki numarayı dokunarak kalıcı kapatın, üstüne kime verdiğinizi yazın. Fotoğraf ve PDF açar. Ücretsiz, üyeliksiz; belge cihazınızdan çıkmaz.">
 <meta property="og:url" content="https://belgekarart.github.io/">
 <meta property="og:image" content="https://belgekarart.github.io/onizleme.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,9 +23,9 @@
 <link rel="apple-touch-icon" href="ikon-512.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stil-c4a9135dbf.css">
-<script type="module" src="belge-karart-e7f48bd37f.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Belge Karart","url":"https://belgekarart.github.io/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"tr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"description":"Kimlik, ehliyet ve dekont fotoğraflarındaki bilgileri tarayıcı içinde kalıcı olarak karartır ve filigran ekler."}</script>
+<link rel="stylesheet" href="stil-ea2ae54a40.css">
+<script type="module" src="belge-karart-b7b96e1561.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Belge Karart","url":"https://belgekarart.github.io/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"tr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"description":"Kimlik, ehliyet ve dekont fotoğraflarındaki ya da PDF sayfasındaki bilgileri tarayıcı içinde kalıcı olarak karartır ve filigran ekler."}</script>
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -34,8 +34,11 @@
 <section class="giris">
   <div class="giris-metin">
     <h1>Belgeyi göndermeden önce numarayı kapatın</h1>
-    <p>Kimlik, ehliyet ya da dekont fotoğrafını açın, gizlemek istediğiniz yere dokunun. Kapattığınız yer dosyadan silinir, fotoğraf cihazınızdan çıkmaz.</p>
-    <button type="button" class="dugme ana" data-belge-ac>Fotoğraf seç</button>
+    <p>Kimlik fotoğrafını ya da PDF dekontu açın, gizlemek istediğiniz yere dokunun. Kapattığınız yer dosyadan silinir, belge cihazınızdan çıkmaz.</p>
+    <div class="ac-dugmeleri">
+      <button type="button" class="dugme ana" data-belge-ac="secici">Fotoğraf seç</button>
+      <button type="button" class="dugme" data-belge-ac="pdf-secici">PDF seç</button>
+    </div>
     <p class="kucuk">Ücretsiz, üyelik yok. Bilgisayarda sürükleyip bırakabilir ya da yapıştırabilirsiniz.</p>
   </div>
   <div class="ornek" id="ornek">
@@ -91,7 +94,7 @@
     <dt>Karartılmış belge kabul edilir mi?</dt>
     <dd>Bu, isteyene bağlı. Banka ve resmî kurumlar çoğu zaman belgenin tamamını görmek ister. Onlara belgeyi kendi uygulamalarından ya da şubelerinden verin.</dd>
     <dt>PDF açabiliyor mu?</dt>
-    <dd>Şimdilik hayır. PDF’in ekran görüntüsünü alıp onu seçin.</dd>
+    <dd>Evet, her seferinde bir sayfa. Sonuç PDF değil, fotoğraf (JPG) olarak iner; bu yüzden kutunun altındaki yazı seçilip kopyalanamaz. Şifreli PDF açılmaz, onun ekran görüntüsünü alın.</dd>
   </dl>
 </section>
 
@@ -108,6 +111,7 @@
 </section>
 
 <input type="file" id="secici" accept="image/*" hidden>
+<input type="file" id="pdf-secici" accept="application/pdf,.pdf" hidden>
 <div id="bildirim" role="alert" hidden></div>
 
 <dialog id="duzenleyici" aria-label="Belge düzenleyici">
@@ -156,6 +160,13 @@
   </div>
 </dialog>
 
+<dialog id="sayfa-secimi" class="soru" aria-labelledby="sayfa-baslik">
+  <h2 id="sayfa-baslik">Hangi sayfayı karartacaksınız?</h2>
+  <p>Her seferinde bir sayfa hazırlanır. Diğer sayfalar dosyaya girmez.</p>
+  <div id="sayfalar"></div>
+  <button type="button" class="dugme" id="sayfa-vazgec">Vazgeç</button>
+</dialog>
+
 <dialog id="uyari" class="soru" aria-labelledby="uyari-baslik">
   <h2 id="uyari-baslik">Hiçbir alan karartılmadı</h2>
   <p id="uyari-metni"></p>
@@ -165,7 +176,7 @@
 
 <dialog id="cikis" class="soru" aria-labelledby="cikis-baslik">
   <h2 id="cikis-baslik">Belge kapatılsın mı?</h2>
-  <p>Koyduğunuz kutular ve filigran silinir. Asıl fotoğrafınıza dokunulmaz.</p>
+  <p>Koyduğunuz kutular ve filigran silinir. Asıl dosyanıza dokunulmaz.</p>
   <button type="button" class="dugme ana" id="cikis-don">Düzenlemeye dön</button>
   <button type="button" class="dugme" id="cikis-kapat">Kapat ve sil</button>
 </dialog>
